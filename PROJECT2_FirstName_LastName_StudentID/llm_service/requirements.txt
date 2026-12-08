@@ -1,0 +1,4 @@
+requests
+FastAPI
+uvicorn
+pika 
