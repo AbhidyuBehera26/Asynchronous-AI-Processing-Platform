@@ -1,4 +1,4 @@
-# Async LLM Query System (FastAPI + RabbitMQ + Docker)
+# Asynchronous AI Processing Platform (UCD Course Project) |  Python, FastAPI, RabbitMQ
 
 An asynchronous microservice architecture for running LLM queries. A FastAPI REST API accepts requests, deducts user credits, queues jobs in RabbitMQ for immediate response, and processes model calls in a background worker with status tracking and automatic credit refunds on failure.
 
